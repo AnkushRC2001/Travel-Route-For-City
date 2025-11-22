@@ -1,0 +1,57 @@
+Line_Name,Color_Code,Route,Stop_Order,Station_Name,Latitude,Longitude,Filled_By
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),1,Dakshineswar,22.654827,88.3575776,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),2,Baranagar,22.652393,88.3723399,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),3,Noapara,22.6367459,88.3850827,Interpolated between neighbors
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),4,Dum Dum,22.6210988,88.3978255,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),5,Belgachhia,22.6067775,88.3852015,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),6,Shyambazar,22.601335,88.3724974,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),7,Shobabazar Sutanuti,22.596,88.3653,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),8,Girish Park,22.5871445,88.3629415,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),9,MG Road,22.5798151,88.3608421,Interpolated between neighbors
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),10,Central,22.5724857,88.3587427,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),11,Chandni Chowk,22.5670118,88.3541581,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),12,Esplanade,"22.5673
+",88.3514,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),13,Park Street,22.5551591,88.3501171,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),14,Maidan,22.5503487,88.3457129,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),15,Rabindra Sadan,22.5419073,88.3447245,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),16,Netaji Bhavan,22.537476,88.3509847,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),17,Jatin Das Park,22.5241535,88.3464729,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),18,Kalighat,22.5191032,88.3461179,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),19,Rabindra Sarobar,22.5057007,88.345126,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),20,Mahanayak Uttam Kumar,22.4966404,88.3453016,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),21,Netaji,22.4809928,88.3460002,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),22,Masterda Surya Sen,22.4735865,88.3606732,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),23,Gitanjali,22.4694673,88.3700115,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),24,Kavi Nazrul,22.4640841,88.3805002,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),25,Shahid Khudiram,22.4659705,88.3916357,Original
+Line-1,Blue,Dakshineswar - Kavi Subhash (New Garia),26,Kavi Subhash,22.4720645,88.3979878,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,1,Howrah Maidan,22.5850528,88.3469761,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,2,Howrah,22.5850528,88.3469761,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,3,Mahakaran,22.571488,88.3504234,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,13,Esplanade,"22.5673
+",88.3514,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,5,Sealdah,22.5668688,88.3698572,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,6,Phoolbagan,22.5721593,88.3894213,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,7,Salt Lake Stadium,22.5731115,88.4030891,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,8,Bengal Chemical,22.5800666,88.4012962,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,9,City Centre,22.6232796,88.4503983,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,10,Central Park,22.4935602,88.362528,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,11,Karunamoyee,22.4851495,88.3349469,Original
+Line-2,Green,Howrah Maidan - Esplanade - Sealdah - Sector V,12,Salt Lake Sector V,22.5779655,88.4348688,Original
+Line-3,Purple,Joka - Majerhat,1,Joka,22.4990719,88.3174036,Original
+Line-3,Purple,Joka - Majerhat,2,Thakurpukur,22.4643677,88.3075322,Original
+Line-3,Purple,Joka - Majerhat,3,Sakherbazar,22.4748938,88.3099377,Original
+Line-3,Purple,Joka - Majerhat,4,Behala Chowrasta,22.4873548,88.3133794,Original
+Line-3,Purple,Joka - Majerhat,5,Behala Bazar,22.4987631,88.3173828,Original
+Line-3,Purple,Joka - Majerhat,6,Taratala,22.5076863,88.3203842,Original
+Line-3,Purple,Joka - Majerhat,7,Majerhat,22.5191466,88.3236555,Original
+Line-4,Yellow,Noapara - NSCBI Airport (Biman Bandar),1,Noapara,22.6140961,88.3882426,Extrapolated from next
+Line-4,Yellow,Noapara - NSCBI Airport (Biman Bandar),2,Dum Dum Cantt.,22.6110961,88.3912426,Interpolated between neighbors
+Line-4,Yellow,Noapara - NSCBI Airport (Biman Bandar),3,Jessore Road,22.6080961,88.3942426,Original
+Line-4,Yellow,Noapara - NSCBI Airport (Biman Bandar),4,Biman Bandar,22.6020961,88.4002426,Extrapolated from previous
+Line-6,Orange,Kavi Subhash (New Garia) - Hemanta Mukherjee (Ruby Hospital),1,Kavi Subhash,22.4720645,88.3979878,Original
+Line-6,Orange,Kavi Subhash (New Garia) - Hemanta Mukherjee (Ruby Hospital),2,Satyajit Ray,22.4846775,88.3926447,Original
+Line-6,Orange,Kavi Subhash (New Garia) - Hemanta Mukherjee (Ruby Hospital),3,Jyotirindra Nath Nandy,22.4949896,88.3968202,Interpolated between neighbors
+Line-6,Orange,Kavi Subhash (New Garia) - Hemanta Mukherjee (Ruby Hospital),4,Kavi Sukanta,22.5053017,88.4009957,Original
+Line-6,Orange,Kavi Subhash (New Garia) - Hemanta Mukherjee (Ruby Hospital),5,Hemanta Mukherjee,22.5151424,88.4013739,Original
